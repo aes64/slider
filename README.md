@@ -9,4 +9,3 @@ Custom slider (carousel) built with pure JavaScript and no libraries. Supports m
 - Responsive resizing
 - Slide navigation with buttons
 - Saves and loads state from cookies (`document.cookie`)
-- OOP structure using ES6 class
